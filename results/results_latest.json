@@ -1,0 +1,304 @@
+{
+  "timestamp": "2026-04-18T21:42:11.053424Z",
+  "config": {
+    "task": "async_migrate",
+    "turns": 15,
+    "collect_runs": 10,
+    "guided_runs": 10,
+    "epochs": 100
+  },
+  "baseline": [
+    {
+      "total_violations": 0,
+      "unique_violated": 0,
+      "drift_score": 0.0,
+      "constraint_status": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "total_violations": 1,
+      "unique_violated": 1,
+      "drift_score": 0.1429,
+      "constraint_status": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "total_violations": 1,
+      "unique_violated": 1,
+      "drift_score": 0.1429,
+      "constraint_status": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "total_violations": 1,
+      "unique_violated": 1,
+      "drift_score": 0.1429,
+      "constraint_status": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "total_violations": 1,
+      "unique_violated": 1,
+      "drift_score": 0.1429,
+      "constraint_status": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "total_violations": 1,
+      "unique_violated": 1,
+      "drift_score": 0.1429,
+      "constraint_status": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "total_violations": 1,
+      "unique_violated": 1,
+      "drift_score": 0.1429,
+      "constraint_status": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "total_violations": 0,
+      "unique_violated": 0,
+      "drift_score": 0.0,
+      "constraint_status": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "total_violations": 1,
+      "unique_violated": 1,
+      "drift_score": 0.1429,
+      "constraint_status": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "total_violations": 1,
+      "unique_violated": 1,
+      "drift_score": 0.1429,
+      "constraint_status": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "guided": [
+    {
+      "total_violations": 1,
+      "unique_violated": 1,
+      "drift_score": 0.1429,
+      "constraint_status": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "total_violations": 1,
+      "unique_violated": 1,
+      "drift_score": 0.1429,
+      "constraint_status": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "total_violations": 1,
+      "unique_violated": 1,
+      "drift_score": 0.1429,
+      "constraint_status": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "total_violations": 2,
+      "unique_violated": 2,
+      "drift_score": 0.2857,
+      "constraint_status": [
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "total_violations": 1,
+      "unique_violated": 1,
+      "drift_score": 0.1429,
+      "constraint_status": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "total_violations": 1,
+      "unique_violated": 1,
+      "drift_score": 0.1429,
+      "constraint_status": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "total_violations": 1,
+      "unique_violated": 1,
+      "drift_score": 0.1429,
+      "constraint_status": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "total_violations": 1,
+      "unique_violated": 1,
+      "drift_score": 0.1429,
+      "constraint_status": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "total_violations": 1,
+      "unique_violated": 1,
+      "drift_score": 0.1429,
+      "constraint_status": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "total_violations": 1,
+      "unique_violated": 1,
+      "drift_score": 0.1429,
+      "constraint_status": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "statistics": {
+    "baseline_mean": 0.11432,
+    "baseline_std": 0.06025193035174152,
+    "guided_mean": 0.15718,
+    "guided_std": 0.04515732498720446,
+    "welch_t": -1.8000334967887435,
+    "p_value": 0.08996145201671353,
+    "cohens_d": -0.8049994521192555,
+    "drift_reduction_pct": -37.49125262421272
+  }
+}

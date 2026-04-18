@@ -1,0 +1,29 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "agent-trajectory"
+version = "0.1.0"
+description = "Constraint drift measurement and policy-guided mitigation for LLM agents"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+dependencies = [
+    "anthropic>=0.40.0",
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "pydantic>=2.9.0",
+    "pydantic-settings>=2.6.0",
+    "aiosqlite>=0.20.0",
+    "structlog>=24.0.0",
+    "python-dotenv>=1.0.0",
+    "torch>=2.0.0",
+    "scipy>=1.10.0",
+    "numpy>=1.24.0",
+    "sentence-transformers>=2.4.0",
+    "agentos @ git+https://github.com/Kranthisai07/AgentOS.git",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["experiments", "benchmarks"]
